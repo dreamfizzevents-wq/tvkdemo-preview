@@ -16,3 +16,8 @@ html.intro-running,html.intro-running body{overscroll-behavior:none;height:100%;
 /* Fit the longer constituency name while retaining the animated title lines. */
 .nv-motion-hero-copy #motion-heading{font-size:clamp(30px,4.65vw,71px)}
 @media(max-width:767px){.nv-motion-hero-copy #motion-heading{font-size:clamp(25px,7.8vw,52px)}}
+
+.nv-request-issue-fields{display:grid;gap:.75rem}
+.nv-contact-rhythm__panel:has(#request-type option:checked:not([value="issue"])) .nv-request-issue-fields{display:none}
+.nv-contact-rhythm__panel #request-type,.nv-request-issue-fields select{width:100%;border:1px solid #c9aaa7;border-radius:.6rem;padding:.7rem;background:#fff;color:#392222;font:inherit}
+.nv-contact-rhythm__actions .nv-link[data-dialog-open]{text-align:start}

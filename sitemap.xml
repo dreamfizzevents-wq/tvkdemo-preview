@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://dreamfizzevents-wq.github.io/tvkdemo-preview/</loc>
+<xhtml:link rel="alternate" hreflang="ta-IN" href="https://dreamfizzevents-wq.github.io/tvkdemo-preview/" />
+<xhtml:link rel="alternate" hreflang="en-IN" href="https://dreamfizzevents-wq.github.io/tvkdemo-preview/en/" />
+<changefreq>weekly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://dreamfizzevents-wq.github.io/tvkdemo-preview/en/</loc>
+<xhtml:link rel="alternate" hreflang="ta-IN" href="https://dreamfizzevents-wq.github.io/tvkdemo-preview/" />
+<xhtml:link rel="alternate" hreflang="en-IN" href="https://dreamfizzevents-wq.github.io/tvkdemo-preview/en/" />
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+</urlset>

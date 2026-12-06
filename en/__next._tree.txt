@@ -1,0 +1,7 @@
+:HL["/tvkdemo-preview/_next/static/chunks/1lfpr2kisd9fu.css","style"]
+:HL["/tvkdemo-preview/assets/intro/whistle.opt.webp","image",{"fetchPriority":"high"}]
+:HL["/tvkdemo-preview/assets/intro/midnight-burgundy.opt.webp","image",{"fetchPriority":"high"}]
+:HL["/tvkdemo-preview/intro/vendor/gsap.min.js","script"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"locale","t":"oc","k":"en","s":[]},"h":65648,"c":"$Q2"}]]
+0:{"b":"D4jrrQEAc949z6Q67CzgA","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

@@ -21,3 +21,8 @@ html.intro-running,html.intro-running body{overscroll-behavior:none;height:100%;
 .nv-contact-rhythm__panel:has(#request-type option:checked:not([value="issue"])) .nv-request-issue-fields{display:none}
 .nv-contact-rhythm__panel #request-type,.nv-request-issue-fields select{width:100%;border:1px solid #c9aaa7;border-radius:.6rem;padding:.7rem;background:#fff;color:#392222;font:inherit}
 .nv-contact-rhythm__actions .nv-link[data-dialog-open]{text-align:start}
+
+.nv-otp-preview{grid-column:1/-1;display:grid;gap:.65rem}
+.nv-otp-preview button{justify-self:start}
+.nv-otp-preview [data-otp-step]{display:grid;gap:.65rem}
+.nv-otp-preview [data-otp-step][hidden],.nv-otp-preview [data-otp-status]:empty{display:none}
